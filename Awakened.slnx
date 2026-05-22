@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Awakened.Application/Awakened.Application.csproj" />
+  <Project Path="Awakened.Domain/Awakened.Domain.csproj" />
+  <Project Path="Awakened.Test/Awakened.Test.csproj" />
+  <Project Path="Awwakened.Infrastructure/Awwakened.Infrastructure.csproj" />
+</Solution>
